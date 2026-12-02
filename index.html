@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faria | Cybersecurity Student</title>
+  <meta name="description" content="Portfolio of Faria, a BS Cybersecurity student at COMSATS University Islamabad.">
+  <meta name="theme-color" content="#fffaf7">
+
+  <!-- Lets CSS know JavaScript is running (used for scroll animations) -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%239b83d8'/%3E%3Ctext x='50' y='72' font-size='64' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EF%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <!-- Devicons for skill logos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <!-- Font Awesome for contact icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== HEADER / NAVIGATION ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Faria - back to top">
+        <span class="logo-mark">F</span>
+        <span class="logo-text">Faria</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="primary-nav" class="nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#journey">Journey</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#goals">Goals</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== 1. HERO ===================== -->
+    <section id="home" class="hero">
+      <div class="hero-glow hero-glow--one" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--two" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1 class="hero-name">Faria</h1>
+          <p class="hero-title">Cybersecurity Student</p>
+          <p class="hero-subtitle">Exploring Cybersecurity, Networking &amp; Technology</p>
+
+          <p class="hero-typing" aria-hidden="true">
+            Currently learning: <span id="typed" class="typed"></span><span class="caret"></span>
+          </p>
+
+          <p class="hero-intro">
+            A second-semester BS Cybersecurity student at COMSATS University Islamabad,
+            building a foundation in cybersecurity, networking, programming and operating systems.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+            <a href="https://github.com/faria-hub" class="btn btn-link" target="_blank" rel="noopener noreferrer">
+              GitHub Profile &rarr;
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="avatar">
+            <img class="avatar-img" src="assets/images/profile/avatar.png.jpeg" alt="Faria">
+          </div>
+          <span class="float-chip chip-teal">Cybersecurity</span>
+          <span class="float-chip chip-blue">Networking</span>
+          <span class="float-chip chip-amber">Linux</span>
+          <span class="float-chip chip-violet">Python</span>
+          <span class="float-chip chip-pink">Java</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 2. ABOUT ===================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">01 &middot; About Me</p>
+          <h2>Learning how systems work, and how to protect them</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I am a second-semester BS Cybersecurity student at COMSATS University Islamabad,
+              building my technical foundation in cybersecurity, networking, programming and operating systems.
+            </p>
+            <p>
+              I am interested in understanding how computer systems work, exploring cybersecurity concepts,
+              solving technical problems, and developing practical skills through hands-on learning and projects.
+            </p>
+            <p>
+              I have completed the TryHackMe Pre Security learning path and am currently progressing through
+              Cyber Security 101. Alongside cybersecurity, I have foundational knowledge of Java and Python,
+              as well as basic front-end web development skills.
+            </p>
+            <p>
+              My goal is to strengthen my technical abilities, build practical projects, take part in
+              cybersecurity challenges, and gain professional experience through internships.
+            </p>
+          </div>
+
+          <aside class="facts-card reveal" style="--d: 120ms" aria-label="Quick facts">
+            <h3>Quick Facts</h3>
+            <dl>
+              <div><dt>University</dt><dd>COMSATS University Islamabad</dd></div>
+              <div><dt>Degree</dt><dd>BS Cybersecurity</dd></div>
+              <div><dt>Semester</dt><dd>2nd Semester</dd></div>
+              <div><dt>Status</dt><dd>Undergraduate Student</dd></div>
+              <div><dt>Interests</dt><dd>Cybersecurity, Networking, Programming, Information Security</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. TECHNICAL SKILLS ===================== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">02 &middot; Technical Skills</p>
+          <h2>What I'm building skills in</h2>
+          <p class="section-sub">Honest and foundational. I'm a student, and every category below is still growing.</p>
+        </header>
+
+        <div class="skills-grid">
+
+          <article class="skill-card reveal" style="--c: var(--teal)">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true">&#128737;</span>
+              <h3>Cybersecurity</h3>
+              <span class="level">Foundational</span>
+            </div>
+            <div class="skill-logos">
+              <div class="skill-logo-item">
+                <img src="https://tryhackme.com/img/favicon.png" alt="TryHackMe" class="skill-logo-img skill-logo-img--thm">
+                <span>TryHackMe</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" style="--c: var(--blue); --d: 80ms">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true">&#127760;</span>
+              <h3>Networking</h3>
+              <span class="level">Foundational</span>
+            </div>
+            <div class="skill-logos">
+              <div class="skill-logo-item">
+                <span class="skill-logo-emoji">&#128268;</span>
+                <span>TCP/IP</span>
+              </div>
+              <div class="skill-logo-item">
+                <span class="skill-logo-emoji">&#127760;</span>
+                <span>DNS</span>
+              </div>
+              <div class="skill-logo-item">
+                <span class="skill-logo-emoji">&#128225;</span>
+                <span>HTTP</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" style="--c: var(--amber); --d: 160ms">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true">&#128187;</span>
+              <h3>Operating Systems</h3>
+              <span class="level">Basic</span>
+            </div>
+            <div class="skill-logos">
+              <div class="skill-logo-item">
+                <i class="devicon-linux-plain colored skill-logo-icon"></i>
+                <span>Linux</span>
+              </div>
+              <div class="skill-logo-item">
+                <i class="devicon-windows8-original colored skill-logo-icon"></i>
+                <span>Windows</span>
+              </div>
+              <div class="skill-logo-item">
+                <i class="devicon-bash-plain colored skill-logo-icon"></i>
+                <span>Bash</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card skill-card--wide reveal" style="--c: var(--violet)">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true">&#9000;</span>
+              <h3>Programming Languages</h3>
+              <span class="level">Foundational</span>
+            </div>
+            <div class="skill-logos">
+              <div class="skill-logo-item">
+                <i class="devicon-java-plain colored skill-logo-icon"></i>
+                <span>Java</span>
+              </div>
+              <div class="skill-logo-item">
+                <i class="devicon-python-plain colored skill-logo-icon"></i>
+                <span>Python</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" style="--c: var(--pink); --d: 80ms">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true">&#127912;</span>
+              <h3>Front-End Development</h3>
+              <span class="level">Basic</span>
+            </div>
+            <div class="skill-logos">
+              <div class="skill-logo-item">
+                <i class="devicon-html5-plain colored skill-logo-icon"></i>
+                <span>HTML5</span>
+              </div>
+              <div class="skill-logo-item">
+                <i class="devicon-css3-plain colored skill-logo-icon"></i>
+                <span>CSS3</span>
+              </div>
+              <div class="skill-logo-item">
+                <i class="devicon-javascript-plain colored skill-logo-icon"></i>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. LEARNING JOURNEY ===================== -->
+    <section id="journey" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">03 &middot; Learning Journey</p>
+          <h2>Step by step, one milestone at a time</h2>
+        </header>
+
+        <ol class="timeline">
+
+          <!-- To add a milestone, copy one <li> and change the status class:
+               status--done  |  status--progress  |  status--planned -->
+
+          <li class="timeline-item reveal" style="--c: var(--teal)">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="status status--done">Certificate Earned</span>
+              <h3>HTML Essentials</h3>
+              <p>Learned the fundamentals of HTML and webpage structure.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal" style="--c: var(--blue); --d: 80ms">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="status status--done">Completed</span>
+              <h3>TryHackMe &middot; Pre Security</h3>
+              <p>Built foundational knowledge of computer systems, networking and cybersecurity.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal" style="--c: var(--amber); --d: 160ms">
+            <span class="timeline-dot timeline-dot--pulse" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="status status--progress">In Progress</span>
+              <h3>TryHackMe &middot; Cyber Security 101</h3>
+              <p>Learning cybersecurity fundamentals through practical exercises and guided labs.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal" style="--c: var(--violet); --d: 240ms">
+            <span class="timeline-dot timeline-dot--hollow" aria-hidden="true"></span>
+            <div class="timeline-card timeline-card--future">
+              <span class="status status--planned">Planned</span>
+              <h3>Future cybersecurity milestones</h3>
+              <p>More learning paths, challenges and projects will be added here as I grow.</p>
+            </div>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== 5. PROJECTS ===================== -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">04 &middot; Projects</p>
+          <h2>Things I've built</h2>
+          <p class="section-sub">Educational projects. Full details and code are on GitHub.</p>
+        </header>
+
+        <div class="projects-grid">
+
+          <!-- ======= HOW TO ADD A NEW PROJECT =======
+               1. Copy one whole <article class="project-card"> block below.
+               2. Change the title, language tag, colour and GitHub link.
+               3. Paste it just before the "More projects" card.
+               Colours: var(--teal) var(--blue) var(--amber) var(--violet) var(--pink)
+          ============================================ -->
+
+          <article class="project-card reveal" style="--c: var(--blue)">
+            <span class="tag">Python</span>
+            <h3>Bank Management System</h3>
+            <a class="btn btn-outline" href="https://github.com/faria-hub/bank-management-system"
+               target="_blank" rel="noopener noreferrer">
+              View on GitHub &rarr;
+            </a>
+          </article>
+
+          <article class="project-card reveal" style="--c: var(--amber); --d: 100ms">
+            <span class="tag">Java</span>
+            <h3>Mini Chat System</h3>
+            <a class="btn btn-outline" href="https://github.com/faria-hub/mini-chat-system-java"
+               target="_blank" rel="noopener noreferrer">
+              View on GitHub &rarr;
+            </a>
+          </article>
+
+          <article class="project-card project-card--soon reveal" style="--c: var(--violet); --d: 200ms">
+            <span class="tag">Coming soon</span>
+            <h3>More projects on the way</h3>
+            <a class="btn btn-outline" href="https://github.com/faria-hub?tab=repositories"
+               target="_blank" rel="noopener noreferrer">
+              All repositories &rarr;
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6. CERTIFICATIONS ===================== -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">05 &middot; Certifications &amp; Training</p>
+          <h2>Credentials and courses</h2>
+        </header>
+
+        <h3 class="subhead reveal">Certification</h3>
+        <div class="cert-grid">
+          <article class="cert-card reveal" style="--c: var(--teal)">
+            <div class="cert-badge" aria-hidden="true">&#127942;</div>
+            <div class="cert-body">
+              <span class="status status--done">Certificate Earned</span>
+              <h4>HTML Essentials Certificate</h4>
+              <!-- Add your certificate image later:
+                   <img src="assets/images/certificates/html-essentials.jpg" alt="HTML Essentials Certificate" loading="lazy"> -->
+            </div>
+          </article>
+        </div>
+
+        <h3 class="subhead reveal">Learning &amp; Training</h3>
+        <div class="cert-grid">
+          <article class="cert-card reveal" style="--c: var(--blue)">
+            <div class="cert-badge" aria-hidden="true">&#9989;</div>
+            <div class="cert-body">
+              <span class="status status--done">Completed</span>
+              <h4>TryHackMe &middot; Pre Security</h4>
+              <p>Learning path</p>
+            </div>
+          </article>
+
+          <article class="cert-card reveal" style="--c: var(--amber); --d: 100ms">
+            <div class="cert-badge cert-badge--pulse" aria-hidden="true">&#9203;</div>
+            <div class="cert-body">
+              <span class="status status--progress">In Progress</span>
+              <h4>TryHackMe &middot; Cyber Security 101</h4>
+              <p>Learning path</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 7. CAREER GOALS / CURRENTLY EXPLORING ===================== -->
+    <section id="goals" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">06 &middot; Career Goals</p>
+          <h2>Where I'm heading</h2>
+          <p class="section-sub">
+            To build a strong foundation in cybersecurity and information technology through continuous learning,
+            practical projects and hands-on experience. I'm open to internships, technical collaboration and
+            cybersecurity competitions.
+          </p>
+        </header>
+
+        <h3 class="subhead reveal">Currently exploring</h3>
+
+        <!-- Edit this list as your interests grow. Copy one <li> to add more. -->
+        <ul class="explore-grid">
+          <li class="explore-item reveal" style="--c: var(--teal)"><span>01</span> Cybersecurity fundamentals</li>
+          <li class="explore-item reveal" style="--c: var(--blue); --d: 60ms"><span>02</span> Security labs</li>
+          <li class="explore-item reveal" style="--c: var(--amber); --d: 120ms"><span>03</span> Networking</li>
+          <li class="explore-item reveal" style="--c: var(--violet); --d: 180ms"><span>04</span> Python scripting</li>
+          <li class="explore-item reveal" style="--c: var(--pink); --d: 240ms"><span>05</span> Linux</li>
+          <li class="explore-item reveal" style="--c: var(--green); --d: 300ms"><span>06</span> Practical security projects</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== 8. CONTACT ===================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">07 &middot; Contact</p>
+          <h2>Let's connect</h2>
+          <p class="section-sub">Open to internships, collaboration and conversations about cybersecurity.</p>
+        </header>
+
+        <div class="contact-icons">
+
+          <a class="contact-icon-card reveal" href="mailto:shahfariaumeed@gmail.com"
+             style="--c: #EA4335" aria-label="Send email to Faria">
+            <span class="contact-icon-wrap" style="background:#fce8e6; border-color:#f5c6c2;">
+              <i class="fa-solid fa-envelope" style="color:#EA4335;"></i>
+            </span>
+            <span class="contact-icon-label">Email</span>
+          </a>
+
+          <a class="contact-icon-card reveal" href="https://github.com/faria-hub"
+             target="_blank" rel="noopener noreferrer"
+             style="--c: #24292e; --d: 80ms" aria-label="Visit Faria's GitHub profile">
+            <span class="contact-icon-wrap" style="background:#e8e8e8; border-color:#c8c8c8;">
+              <i class="fa-brands fa-github" style="color:#24292e;"></i>
+            </span>
+            <span class="contact-icon-label">GitHub</span>
+          </a>
+
+          <a class="contact-icon-card reveal" href="https://www.linkedin.com/in/faria-umeed-shah-a6a85a451"
+             target="_blank" rel="noopener noreferrer"
+             style="--c: #0A66C2; --d: 160ms" aria-label="Visit Faria's LinkedIn profile">
+            <span class="contact-icon-wrap" style="background:#e7f0fa; border-color:#b3cfed;">
+              <i class="fa-brands fa-linkedin-in" style="color:#0A66C2;"></i>
+            </span>
+            <span class="contact-icon-label">LinkedIn</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== 9. FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Faria</strong>
+        <span>Cybersecurity Student</span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="https://github.com/faria-hub" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/faria-umeed-shah-a6a85a451" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:shahfariaumeed@gmail.com">shahfariaumeed@gmail.com</a></li>
+      </ul>
+      <p class="copyright">&copy; <span id="year">2026</span> Faria. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" aria-label="Back to top" hidden>&uarr;</button>
+
+  <script src="js/navigation.js" defer></script>
+  <script src="js/effects.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

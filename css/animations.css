@@ -1,0 +1,78 @@
+/* =========================================================
+   FARIA PORTFOLIO - animations.css
+   Light, subtle animations only.
+   ========================================================= */
+
+/* ---------- Scroll reveal ----------
+   Elements with class "reveal" fade in when scrolled into view.
+   The ".js" class is added by a tiny script in index.html, so if
+   JavaScript is off, everything is still visible. */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+  transition-delay: var(--d, 0ms);
+}
+.js .reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- Hero ---------- */
+.hero-name { animation: gradientShift 8s ease infinite; }
+@keyframes gradientShift {
+  0%, 100% { background-position: 0% center; }
+  50%      { background-position: 100% center; }
+}
+
+.avatar { animation: avatarFloat 6s ease-in-out infinite; }
+@keyframes avatarFloat {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-12px); }
+}
+
+.float-chip { animation: chipFloat 5s ease-in-out infinite; }
+.chip-blue   { animation-delay: -1s; }
+.chip-amber  { animation-delay: -2s; }
+.chip-violet { animation-delay: -3s; }
+.chip-pink   { animation-delay: -4s; }
+@keyframes chipFloat {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-9px); }
+}
+
+.hero-glow--one { animation: glowDrift 14s ease-in-out infinite; }
+.hero-glow--two { animation: glowDrift 18s ease-in-out infinite reverse; }
+@keyframes glowDrift {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(40px, 30px); }
+}
+
+/* Typing caret */
+.caret { animation: blink 1s steps(2, start) infinite; }
+@keyframes blink { to { visibility: hidden; } }
+
+/* ---------- "In progress" pulse ---------- */
+.timeline-dot--pulse { animation: pulseRing 2s ease-out infinite; }
+@keyframes pulseRing {
+  0%   { box-shadow: 0 0 0 2px var(--c), 0 0 0 2px rgba(239, 180, 95, 0.6); }
+  100% { box-shadow: 0 0 0 2px var(--c), 0 0 0 14px rgba(239, 180, 95, 0); }
+}
+
+.cert-badge--pulse { animation: badgePulse 2.4s ease-in-out infinite; }
+@keyframes badgePulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.08); }
+}
+
+/* ---------- Respect "reduce motion" settings ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .js .reveal { opacity: 1; transform: none; }
+}
